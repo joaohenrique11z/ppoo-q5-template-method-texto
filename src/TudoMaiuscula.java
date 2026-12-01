@@ -2,9 +2,10 @@ public class TudoMaiuscula extends ProcessadorTexto {
 
     @Override
     protected char[] converterCaracteres(char[] chars) {
+        char[] resultado = new char[chars.length];
         for (int i = 0; i < chars.length; i++) {
-            chars[i] = Character.toUpperCase(chars[i]);
+            resultado[i] = Character.toUpperCase(chars[i]);
         }
-        return chars;
+        return resultado;
     }
 }
